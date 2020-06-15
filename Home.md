@@ -8,23 +8,26 @@ Visitor Management is a Power App which digitizes visitor management processes a
 Using the Visitor Management app in Microsoft Teams, employees within an organization can raise visitor requests and front desk team can manage the  incoming requests.
 
 Tha app workflow is described below:
-	1. Employees will raise a request in the app by filling in the visitor details like Name, Location, Organization details etc
-	[[/Images/CreateRequest.png|Create request]]
-	2. The Admin team will be notified of the incoming request through a Power Automated based adaptive card sent to the designated team in Microsoft Teams
+
+1. Employees will raise a request in the app by filling in the visitor details like Name, Location, Organization details etc
+	
+[[/Images/CreateRequest.png|Create request]]
+
+2. The Admin team will be notified of the incoming request through a Power Automated based adaptive card sent to the designated team in Microsoft Teams
+
 	[[/Images/AdminNotification.png|Admin Notification]]
-    3. Once the visitor arrives on-site, the admin team can search for the visitor entry in the Power App and notify the host about the visitor arrival
+
+3. Once the visitor arrives on-site, the admin team can search for the visitor entry in the Power App and notify the host about the visitor arrival
+
 	[[/Images/NotifyHost.png|Notify Host]]
 	[[/Images/HostNotification.png|Host Notification]]
 
-
-
-
  
-- [Solution overview](https://github.com/OfficeDev/<<TODO>>/wiki/Solutionoverview)
+- [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Solutionoverview)
 
-- [Data stores](https://github.com/OfficeDev/<<TODO>>/wiki/Datastores)
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Datastores)
 
 - Deploying the app
 
-     - [Deployment guide](https://github.com/OfficeDev/<<TODO>>/wiki/Deployement-guide)
-     - [Troubleshooting](https://github.com/OfficeDev/<<TODO>>/wiki/Troubleshooting)
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Deployement-guide)
+     - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Troubleshooting)
