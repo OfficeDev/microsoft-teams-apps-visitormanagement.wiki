@@ -25,15 +25,15 @@ Please ignore this step from 1-7 if you already have a team of admins(who have t
 7. Confirm if a new team is created successfully. 
 8. Next to the team name, click on the "..." and select "Get link to team".
 
-    ![Teamid1](/Wiki/Images/Teamid1.jpg)
+	[[/Images/Teamid1.png|Team ID]]
 
 9. Click on "Copy" to copy the link to clipboard.
  
-    ![Teamid2](/Wiki/Images/Teamid2.png)
+	[[/Images/Teamid2.png|Team ID]]
    
 10.  Get the groupID and channelID query string value as shown below:
 
-     ![ChangeChannelId](/Wiki/Images/ChangeChannelId.png)
+	 [[/Images/ChangeChannelId.png|ChangeChannelId]]
    
 11. Copy the groupId and channelId as it will be used in further steps.
 
@@ -54,7 +54,7 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 # Step 3: Create SharePoint lists
 
-* Import the [package](https://github.com/OfficeDev/<todo>) zip file.
+* Import the [package](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement) zip file.
 
 * [Click here](https://us.flow.microsoft.com/en-us/) to Signup/Login into Power Automate.
 
@@ -62,7 +62,7 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 * For SharePoint Connection resource type under related resources click on "Select during import" and select connection which appears on right rail.
 
-![CreateSharePointList3list](/Wiki/Images/CreateSharePointList3.jpg)
+[[/Images/CreateSharePointList3.png|Create SharePoint list]]
 
 * IF there are no connectons in thr right rail click on Create new, it will redirect to a new page where you can add a new connection by searching for SharePoint and logging in.
 
@@ -91,6 +91,7 @@ _Note: Populate the Branch List with names of branches under Title column before
 _Note: Power App automatically displays local time but Power Automate converts everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
 
 ![VisitorManagementConfirmationFlow5](/Wiki/Images/VisitorManagementConfirmationFlow5.jpg)
+[[/Images/VisitorManagementConfirmationFlow5.png|Configure Power Automate]]
 
 7. Import Security Confirmation VSM flow.
 
@@ -100,7 +101,7 @@ _Note: Power App automatically displays local time but Power Automate converts e
 
 10. Select destinaton timezone in Convert time zone step and save.
 
-![VisitorManagementSecurityConfirmation](/Wiki/Images/VisitorManagementSecurityConfirmation.jpg)
+[[/Images/VisitorManagementSecurityConfirmation.png|Configure Power Automate]]
 
 # Step 5: Import Power Apps packages
 
@@ -118,7 +119,7 @@ _Note: You can change the name of Power App by clicking on wrench icon while imp
 
 6. Under "Get items" step paste or select the SharePoint site address from dropdown.
 
-![VisitormanagementUserGallery](/Wiki/Images/VisitormanagementUserGallery.jpg)
+[[/Images/VisitormanagementUserGallery.png|VisitormanagementUserGallery]]
 
 7. Edit the Power App, Under Data sources, remove the demo Visitor List and Branch List by clicking on "...".
 
@@ -136,7 +137,7 @@ _Note: You can change the name of Power App by clicking on wrench icon while imp
 
 14. Select Destination time zone in step "Converttime zone" and save.
 
-![VisitorManagementSecurityGallery](/Wiki/Images/VisitorManagementSecurityGallery.jpg)
+[[/Images/VisitorManagementSecurityGallery.png|VisitorManagementSecurityGallery]]
 
 15. Edit the Power App, Under Data sources, remove the demo Visitor List and Branch List by clicking on "...".
 
@@ -152,7 +153,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 3. Go to Apps menu in the left menu bar and you will be able to see the app you have imported.
 
-	![ShareVisitorManagement](/Wiki/Images/ShareVisitorManagement.jpg)
+	[[/Images/ShareVisitorManagement.png|Share app]]
 
 4. Click on 3 dots (Options) for your app and click on Share.
 
@@ -162,17 +163,17 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 7. Go to SharePoint site that is created during  step 2 and click on Settings icon at top right corner and click on the "Site permission":
 		
-	![sharesharepointsite-part1.png](/Wiki/Images/sharesharepointsite-part1.jpg)
+	[[/Images/sharesharepointsite-part1.png|SharePoint site permissions]]
 
 8. Click on "Advanced Permissions settings".
 
 9. Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
 	
-	![sharesharepointsite-part2.png](/Wiki/Images/sharesharepointsite-part2.png)
+	[[/Images/sharesharepointsite-part2.png|SharePoint site permissions]]
 
 	**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
 	
-	![sharesharepointsite-part3.png](/Wiki/Images/sharesharepointsite-part3.png)
+	[[/Images/sharesharepointsite-part3.png|SharePoint site permissions]]
 
 # Step 7: Export Teams Package
 
@@ -182,7 +183,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 3. Click on 3 dots (Options) for your app and click on Add to Teams.
 
-	![ShareVisitorManagement](/Wiki/Images/ShareVisitorManagement.jpg)
+	[[/Images/ShareVisitorManagement.png|Share Power App]]
 
 4. Click on Download App in the popup to download a zip package.
 
@@ -196,7 +197,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 _Note:We recommend adding Visitor management admins package as a tab in Team meant for admins and just click on add for users package and users will be able to access/pin this app by visiting Apps-->Built for Contoso ._
  
-![Install1](/Wiki/Images/Install1.jpg)
+[[/Images/Install1.png|Install Power App]]
 
 4. Select a team or channel name.
 
