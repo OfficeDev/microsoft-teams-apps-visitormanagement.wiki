@@ -1,13 +1,11 @@
 
 ## Visitor Management App Template
 
-As business grow and staff needs changed, the manual visit check-in procedures start to become inefficient when it comes to things like maintaining physical copies of the visitor details, manual notifications, auditing etc.  As technology becomes ever more prevalent in our daily interactions, seeking ways to improve front desk and guest reception processes has never been more top-of-mind for many business organizations.
+As business grow and staff needs changed, the manual visit check-in procedures start to become inefficient when it comes to things like maintaining physical copies of the visitor details, manual notifications, auditing etc.  As technology becomes ever more prevalent in our daily interactions, seeking ways to improve front desk and guest reception processes has never been more top-of-mind for many business organizations.Visitor Management is a one such app which leverages the capabilities offered by Power App to digitize the visitor management and enable centralized management of the processes.
 
-Visitor Management is a Power App which digitizes visitor management processes and enable centralized management of the process.
+Using the Visitor Management app in Microsoft Teams, employees within an organization can raise visitor requests and front desk team can manage the incoming requests.
 
-Using the Visitor Management app in Microsoft Teams, employees within an organization can raise visitor requests and front desk team can manage the  incoming requests.
-
-Tha app workflow is described below:
+The app workflow is described below:
 
 1. Employees will raise a request in the app by filling in the visitor details like Name, Location, Organization details etc
 	
