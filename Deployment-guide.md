@@ -1,22 +1,18 @@
-## Deployment Guide
-
 **Prerequisites**
 
--Office 365
+To begin, you will need:
 
--Sign up for Power Apps
+- Office 365
+- Sign up for Power Apps
+- Sign up Power Automate
+- A valid SharePoint Online license and permission to create lists and store data
+- A copy of Visitor management app zip [package](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/archive/master.zip) 
 
--Sign up Power Automate
-
--A valid SharePoint Online license and permission to create lists and store data
-
--A copy of Visitor management app zip package 
-
-# Step 1: Create a Visitor management admins/security group 
+## Step 1: Create a Visitor management admins/security group 
 
 Please ignore this step from 1-7 if you already have a team of admins(who have the privilege to manage approval and rejection of team creation requests) and continue with #8. 
 
-1. Open Teams desktop app or open [https://teams.microsoft.com/go#](https://teams.microsoft.com/go#) 
+1. Open Teams desktop app or the web app 
 2. Click on the **Teams** tab in the left menu bar.
 3. Click on **Join or create team** > click **Create team** button.
 4. Select **Build your team from scratch** > Select **Private** .
@@ -38,7 +34,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have t
 11. Copy the groupId and channelId as it will be used in further steps.
 
 
-#Step 2: Create SharePoint site
+## Step 2: Create SharePoint site
 
 Please ignore this step if you already have a SharePoint site intended to use for Visitor management application.
 
@@ -52,7 +48,7 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
  _Note: You can share SharePoint site to all intended users of Visitor management application once the application is setup completely_
 
-# Step 3: Create SharePoint lists
+## Step 3: Create SharePoint lists
 
 * Import the [package](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement) zip file.
 
@@ -74,7 +70,7 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 _Note: Populate the Branch List with names of branches under Title column before using the application_
 
-# Step 4: Import and setup flows
+## Step 4: Import and setup flows
 
 1. Import VisitorManagementConfirmation flow. 
 
@@ -90,7 +86,6 @@ _Note: Populate the Branch List with names of branches under Title column before
 
 _Note: Power App automatically displays local time but Power Automate converts everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
 
-![VisitorManagementConfirmationFlow5](/Wiki/Images/VisitorManagementConfirmationFlow5.jpg)
 [[/Images/VisitorManagementConfirmationFlow5.png|Configure Power Automate]]
 
 7. Import Security Confirmation VSM flow.
@@ -103,7 +98,7 @@ _Note: Power App automatically displays local time but Power Automate converts e
 
 [[/Images/VisitorManagementSecurityConfirmation.png|Configure Power Automate]]
 
-# Step 5: Import Power Apps packages
+## Step 5: Import Power Apps packages
 
 1. Click here https://powerapps.microsoft.com/en-us/ Login/Signup into Power Apps.
 
@@ -145,7 +140,7 @@ _Note: You can change the name of Power App by clicking on wrench icon while imp
 
 _Note: Save and publish both the Power Apps once Data sources are added._
 
-# Step 6: Share Power Apps and SharePoint site
+## Step 6: Share Power Apps and SharePoint site
 
 1. Admin needs to share the app to all individuals who will be using the app.
 
@@ -175,7 +170,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 	
 	[[/Images/sharesharepointsite-part3.png|SharePoint site permissions]]
 
-# Step 7: Export Teams Package
+## Step 7: Export Teams Package
 
 1. Open [https://make.preview.powerapps.com/](https://make.preview.powerapps.com/)
 
@@ -187,7 +182,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 4. Click on Download App in the popup to download a zip package.
 
-# Step 8: Adding app to teams
+## Step 8: Adding app to teams
 
 1. Go to Teams > Apps (in the left menu) > Upload a Custom App.
 
