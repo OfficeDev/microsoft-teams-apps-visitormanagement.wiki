@@ -1,21 +1,26 @@
 
 ## Visitor Management App Template
 
-As business grow and staff needs changed, the manual visit check-in procedures start to become inefficient when it comes to things like maintaining physical copies of the visitor details, manual notifications, auditing etc.  As technology becomes ever more prevalent in our daily interactions, seeking ways to improve front desk and guest reception processes has never been more top-of-mind for many business organizations.Visitor Management is a one such app which leverages the capabilities offered by Power App to digitize the visitor management and enable centralized management of the processes.
+Visitor Management is a custom app that enables organizations to efficiently manage visitor requests through visitor dashboards and automation of workflows. The app brings together the goodness of Microsoft Teams, Power Platform and SharePoint to enable easy creation of visitor requests, central tracking and real-time notifications.
 
-Using the Visitor Management app in Microsoft Teams, employees within an organization can raise visitor requests and front desk team can manage the incoming requests.
+## Key features
+* Employees can easily create visitor requests
+* Employees can easily track all their visitor requests through a dashboard
+* Employees receive notifications when their requests are confirmed by admin team (security or front desk operations team)
+* Admin team can view all visitors arriving in a day via central dashboard
+* Admin team can notify employees when visitors arrive on premises
 
-The app workflow is described below:
+Here are some of the workflows in action:
 
-1. Employees will raise a request in the app by filling in the visitor details like Name, Location, Organization details etc
+1. An employee creates a request by submitting visitor details through the app
 	
 [[/Images/CreateRequest.png|Create request]]
 
-2. The Admin team will be notified of the incoming request through a Power Automated based adaptive card sent to the designated team in Microsoft Teams
+2. The admin team is notified of the incoming request through a notification delivered via Power Automate in a dedicated channel
 
 	[[/Images/AdminNotification.png|Admin Notification]]
 
-3. Once the visitor arrives on-site, the admin team can search for the visitor entry in the Power App and notify the host about the visitor arrival
+3. Once the visitor arrives on premises, the admin team can easily notify the host
 
 	[[/Images/NotifyHost.png|Notify Host]]
 	[[/Images/HostNotification.png|Host Notification]]
