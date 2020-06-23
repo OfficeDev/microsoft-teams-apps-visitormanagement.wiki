@@ -4,7 +4,7 @@
 
 Visitor Management app uses Office 365 connectors to get logged in user information and uses SharePoint list to store this information along with other input details. 
 
-Following are data stores:
+Following are data stores used in the app:
 
 ### SharePoint List
 
