@@ -6,7 +6,7 @@ To begin, you will need:
 - Sign up for Power Apps
 - Sign up Power Automate
 - A valid SharePoint Online license and permission to create lists and store data
-- A copy of Visitor management app zip [package](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/archive/master.zip) 
+- A copy of the Visitor management app zip [package](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/archive/master.zip) 
 
 ## Step 1: Create a Visitor management admins/security group 
 
@@ -17,7 +17,7 @@ Please ignore this step from 1-7 if you already have a team of admins(who have t
 3. Click on **Join or create team** > click **Create team** button.
 4. Select **Build your team from scratch** > Select **Private** .
 5. Provide Team name and description > Click **Next** .
-6. After that a popup will open where you need to add members in your created team. Add all the members and then close the popup.
+6. After that, a popup will open where you need to add members in your created team. Add all the members and then close the popup.
 7. Confirm if a new team is created successfully. 
 8. Next to the team name, click on the "..." and select "Get link to team".
 
@@ -34,9 +34,9 @@ Please ignore this step from 1-7 if you already have a team of admins(who have t
 11. Copy the groupId and channelId as it will be used in further steps.
 
 
-## Step 2: Create SharePoint site
+## Step 2: Create a SharePoint site
 
-Please ignore this step if you already have a SharePoint site intended to use for Visitor management application.
+Please ignore this step if you already have a SharePoint site intended to use for the Visitor management application.
 
 * Login to SharePoint (i.e https://tenant-name.sharepoint.com/ ) and click on Create site.
 
@@ -46,7 +46,7 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 * Keep the SharePoint site address handy as it will be needed multiple times in further steps.
 
- _Note: You can share SharePoint site to all intended users of Visitor management application once the application is setup completely_
+ _Note: You can share SharePoint site to all intended users of Visitor management application once the application is set up completely_
 
 ## Step 3: Create SharePoint lists
 
@@ -56,33 +56,33 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 * Click on Import at the top rail of the page and select CreateSharePointListsVisitorManagement zip package.
 
-* For SharePoint Connection resource type under related resources click on "Select during import" and select connection which appears on right rail.
+* For SharePoint Connection resource type under related resources click on "Select during import" and select connection which appears on the right rail.
 
 [[/Images/CreateSharePointList3.png|Create SharePoint list]]
 
-* IF there are no connectons in thr right rail click on Create new, it will redirect to a new page where you can add a new connection by searching for SharePoint and logging in.
+* If there are no connections in the right rail click on Create new, it will redirect to a new page where you can add a new connection by searching for SharePoint and logging in.
 
-* Click on Refresh list, select name and save.
+* Click on Refresh list, select name, and save.
 
 * Run the flow, click continue and SharePoint permissions and enter SharePoint site URL created in Step 2 under TeamSharePointUrl box and run flow.
 
-* You can verify SharePoint lists by clicking on Site contents present on left rail of site.
+* You can verify SharePoint lists by clicking on Site contents present on the left rail of site.
 
 _Note: Populate the Branch List with names of branches under Title column before using the application_
 
-## Step 4: Import and setup flows
+## Step 4: Import and setup flow
 
 1. Import VisitorManagementConfirmation flow. 
 
-2. Under related rources select Microsoft Teams connection and SharePoint connection by clicking on the wrench icon.
+2. Under related resources select Microsoft Teams connection and SharePoint connection by clicking on the wrench icon.
 
-3. If Microsoft teams connection is not visible in right rail, click on create new and add teams connection same as SharePoint conectin mentioned in step 2.
+3. If Microsoft teams connection is not visible in the right rail, click on create new and add teams connection the same as SharePoint connection mentioned in step 2.
 
 4. Once imported, click edit and enter SharePoint site address and select Visitor List in step "When an item is created" and Initialize site address step.
 
 5. Enter groupId and ChannelId under TeamID and ChannelID steps.
 
-6. Under Convert time zone step, select Destination time zone according to your local timezone and save.
+6. Under the Convert time zone step, select the Destination time zone according to your local timezone and save.
 
 _Note: Power App automatically displays local time but Power Automate converts everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
 
@@ -90,11 +90,11 @@ _Note: Power App automatically displays local time but Power Automate converts e
 
 7. Import Security Confirmation VSM flow.
 
-8. Select SharePoint and Microsoft teams connections by clicking on wrench icon.
+8. Select SharePoint and Microsoft Teams connections by clicking on the wrench icon.
 
 9. Edit flow select SharePoint site and Visitor List in steps "When an item is created or modified" and "Update item".
 
-10. Select destinaton timezone in Convert time zone step and save.
+10. Select destination timezone in the Convert time zone step and save.
 
 [[/Images/VisitorManagementSecurityConfirmation.png|Configure Power Automate]]
 
@@ -102,23 +102,23 @@ _Note: Power App automatically displays local time but Power Automate converts e
 
 1. Click here https://powerapps.microsoft.com/en-us/ Login/Signup into Power Apps.
 
-2. Click on Apps on the left rail and click on "Import canvas app" visible at top of the page.
+2. Click on Apps on the left rail and click on "Import canvas app", visible at top of the page.
 
-3. Select Visitor management zip package and select SharePoint connection by clicking on wrench icon, same as step 3 and 4.
+3. Select Visitor management zip package and select SharePoint connection by clicking on the wrench icon, same as steps 3 and 4.
 
 4. Click Import and the app will be ready to open.
 
-_Note: You can change the name of Power App by clicking on wrench icon while importing._
+_Note: You can change the name of Power App by clicking on the wrench icon while importing._
 
 5. Click on Flows on the left rail and edit Visitor Management User Gallery.
 
-6. Under "Get items" step paste or select the SharePoint site address from dropdown.
+6. Under "Get items" step paste or select the SharePoint site address from the dropdown.
 
 [[/Images/VisitormanagementUserGallery.png|VisitormanagementUserGallery]]
 
 7. Edit the Power App, Under Data sources, remove the demo Visitor List and Branch List by clicking on "...".
 
-8. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site addess and click on connect, select Visitor List and Branch List.
+8. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select Visitor List, and Branch List.
 
 9. Click "Import canvas app" Visitor management admins zip package.
 
@@ -128,21 +128,21 @@ _Note: You can change the name of Power App by clicking on wrench icon while imp
 
 12. Under "Get items" step paste or select the SharePoint site address from dropdown, select Visitor List in List Name and save.
 
-13. Edit  NotifyHostOfVisitor flow and paste SharePoint site in step "initialize and Set SharePoint Site Address" step.
+13. Edit  NotifyHostOfVisitor flow and paste the SharePoint site in step "initialize and Set SharePoint Site Address" step.
 
-14. Select Destination time zone in step "Converttime zone" and save.
+14. Select the Destination time zone in step "Convert time zone" and save.
 
 [[/Images/VisitorManagementSecurityGallery.png|VisitorManagementSecurityGallery]]
 
 15. Edit the Power App, Under Data sources, remove the demo Visitor List and Branch List by clicking on "...".
 
-16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site addess and click on connect, select Visitor List and Branch List.
+16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select Visitor List, and Branch List.
 
 _Note: Save and publish both the Power Apps once Data sources are added._
 
 ## Step 6: Share Power Apps and SharePoint site
 
-1. Admin needs to share the app to all individuals who will be using the app.
+1. Admin needs to share the app with all individuals who will be using the app.
 
 2. Open [https://make.preview.powerapps.com/](https://make.preview.powerapps.com/)
 
@@ -152,9 +152,9 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 4. Click on 3 dots (Options) for your app and click on Share.
 
-5. Enter the group name meant for users in the popup and click on Share. You can also add additional members if needed. This is required to allow members to access Visitor management App. 
+5. Enter the group name meant for users in the popup and click on Share. You can also add additional members if needed. This is required to allow members to access the Visitor management App. 
 
-6. Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
+6. Admin also needs to share the SharePoint site to all individuals who will be using the app. To provide access to the SharePoint site, please follow the steps below:
 
 7. Go to SharePoint site that is created during  step 2 and click on Settings icon at top right corner and click on the "Site permission":
 		
@@ -162,11 +162,11 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 8. Click on "Advanced Permissions settings".
 
-9. Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
+9. Click on the Grant Members option from the top menu bar and search the user name or type the email address of the user to whom you want to share the site.
 	
 	[[/Images/sharesharepointsite-part2.png|SharePoint site permissions]]
 
-	**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
+	**Note:** Once Admin shares the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. Users/Co-owner should click on "Allow" to use the app.
 	
 	[[/Images/sharesharepointsite-part3.png|SharePoint site permissions]]
 
@@ -182,7 +182,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 4. Click on Download App in the popup to download a zip package.
 
-## Step 8: Adding app to teams
+## Step 8: Adding the app to teams
 
 1. Go to Teams > Apps (in the left menu) > Upload a Custom App.
 
@@ -190,7 +190,7 @@ _Note: Save and publish both the Power Apps once Data sources are added._
 
 3. Click on Add > Add to a team in the popup.
 
-_Note:We recommend adding Visitor management admins package as a tab in Team meant for admins and just click on add for users package and users will be able to access/pin this app by visiting Apps-->Built for Contoso ._
+_Note: We recommend adding Visitor management admins package as a tab in Team meant for admins and just click on add for users package and users will be able to access/pin this app by visiting Apps-->Built for Contoso ._
  
 [[/Images/Install1.png|Install Power App]]
 
