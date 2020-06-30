@@ -2,7 +2,7 @@
 
 ## Data Stores
 
-Visitor Management app uses Office 365 connectors to get logged in user information and uses SharePoint list to store this information along with other input details. 
+Visitor Management app uses Office 365 connectors to get logged in user information and uses SharePoint lists to store this information along with other input details. 
 
 Following are data stores used in the app:
 
@@ -23,13 +23,13 @@ Visitor list stores the details of both host and visitor.
 |OrganizationDetails|Single line of text|Name and address details of the visitor's organization |
 |ArrivalDateAndTime|Date and time|DateTime stamp when the visitor is supposed to arrive|
 |PurposeOfVisit|Multiple lines of text|The purpose of the visitor|
-|VisitorRequestStatus|Choice|Current status of the request i.e whether the request is in pending state or confirmed or acknowledged or deleted|
+|VisitorRequestStatus|Choice|Current status of the request i.e whether the request is in a pending state or confirmed or acknowledged or deleted|
 |HostNotes|Single line of text |Comment or note given by host while acknowledging the request|
 |RequestType|Choice|Whether the type of request is scheduled or walk-in|
 |NotifiedCount|Number|Number of times host gets notified|
 |NotifiedAt|Date and time|DateTime stamp when the host gets notification |
 |AcknowledgedAt|Date and time|DateTime stamp when the request is acknowledged|
-|RequestStatusInternal|Choice|To trigger flow based on the status to send adaptive card to host once security team confirms request|
+|RequestStatusInternal|Choice|To trigger flow based on the status to send an adaptive card to host once security team confirms request|
 |UniqueRowIdentifier|Single line of text| Unique GUID for each request |
 
 **Branch List**
@@ -44,9 +44,9 @@ Branch list stores the details of all the host branches.
 
 ### Flows
 
-- Visitor Management Confirmation: Notify Security team about new request.
+- Visitor Management Confirmation: Notify the Security team about a new request.
 
-- ConfirmationFlow: Notify host about successful approval of request.
+- ConfirmationFlow: Notify host about successful approval of the request.
 
 - NotifyHostOfVisitor: Notify host about the user's arrival.
 
@@ -60,8 +60,8 @@ Branch list stores the details of all the host branches.
 
 Office 365 Users is the Office 365 connector which provides logged in user's information. The attributes which are being used in this app are:
 
-- Email id: Email id of signed in user
+- Email id: Email id of the signed-in user
 
-- Name: Display name of user
+- Name: Display name of the user
 
 
