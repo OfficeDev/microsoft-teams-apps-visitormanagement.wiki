@@ -28,11 +28,11 @@ Here are some of the workflows in action:
 	[[/Images/HostNotification.png|Host Notification]]
 
  
-- [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Solutionoverview)
+- [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Solution-overview)
 
-     - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Datastores)
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Data-stores)
 
 - Deploying the app
 
-     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Deployement-guide)
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Deployment-guide)
      - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-app-visitormanagement/wiki/Troubleshooting)
